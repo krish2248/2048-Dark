@@ -164,4 +164,4 @@ MIT — do whatever you want with it.
 
 ---
 
-Built with vanilla HTML, CSS, and JS. No frameworks. No build tools. Just vibes.
+There is also a [native Android version](https://github.com/krish2248/2048-dark-apk) in Kotlin with bigger boards and more modes.
